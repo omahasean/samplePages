@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<head>
+    <title>About Me</title>
+</head>
+<body>
+<!-- you might be thinking, what is this absolute malarky, its CSS, it's how you make everything look very pretty, you can change fonts, organize and color your page, animate even it does a lot!-->
+    <div style="display: flex; flex: 1 1 100%; align-items: center; flex-direction: column; background-color: darkgray;">
+        <!-- flex and grid are some of the most powerful items in all of online development, we'll cover it more later but try it out, it gets crazy -->
+        <h1 style="font-family: 'Courier New', Courier, monospace;">About Me</h1>
+        <div style="background-color: chocolate;">
+            <h2 style="font-family: 'Courier New', Courier, monospace;">Intro</h2>
+            <p style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+                Hello, my name is <b>Sean Griswold</b> and I'm <i>literally</i> the best coder you'll ever meet. From atop my pedestal I'll be speaking at you about how HTML works! Let's talk about this current container I'm typing in. This is the &lt;p&gt; the mighty paragraph. Paragraphs hold all kinds of text, they'll handle some default wrapping and formatting as well as indenting.
+            </p>
+            <p style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+                You may also notice, if you shrink the page that the above paragraph and the below paragraph behave mostly the same. 
+            </p>
+            <div style="font-family: fantasy;">
+                You may notice via the inspect tab (under elements) or with your eyes that I've seperated this out with a div, div's are like boxes in that they don't really do much but hold things, but you'll find quite quickly that divs are extremely powerful ways of grouping data, text, or anything really.
+            </div>
+            <div style="font-family: fantasy; background-color: beige;">
+                <h3 style="font-family: 'Courier New', Courier, monospace;">Divs Hold it down</h3>
+                <p style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Here is a lovely picture I made for you</p>
+                <img src="../public/Screenshot 2024-11-01 093943.png" alt="image"/>
+                <p style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">By making all these items in a div I can separate this out and say to other developers, hey all these items are together, please don't move them around unless you know what you're doing</p>
+            </div>
+            <div>
+                <h3>Helpful Links!</h3>
+                <ul>
+                <ul>
+                    <li style="list-style-type: hiragana;">
+                        <a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/">Helpful Flexbox Tips and Tricks</a>
+                    </li>
+                    <li style="list-style-type: hiragana;">
+                        <a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/">Helpful Flexbox Tips and Tricks</a>
+                    </li>
+                    <li style="list-style-type: hiragana;">
+                        <a href="https://csszengarden.com/">Sample Pages built with just CSS and HTML</a>
+                    </li>
+                    <li style="list-style-type: hiragana;">
+                        <a href="https://www.cssfontstack.com/">Fonts!</a>
+                    </li>
+                    <li style="list-style-type: hiragana;">
+                        <a href="https://code.tutsplus.com/tutorials/the-30-css-selectors-you-must-memorize--net-16048">CSS Specificity Cheat Sheets</a>
+                    </li>
+                </ul>                </ul>
+            </div>
+            
+            <!-- This is a comment, it lets me tell developers or inspectors things on the page without posting them. I can use them to say things like "You're not supposed to be here" or "I'll clean this up later (famous last words)"-->
+            <div style="font-family: fantasy; background-color: aqua;">
+                <h3 style="font-family: 'Courier New', Courier, monospace;">Lastly</h3>
+                <p style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">You may notice this page is very plain looking, we can spruce this whole page up a few ways via some CSS. CSS goes hand in hand like PB&J, like Sour Cream and a bunch of food you like, like Sushi and vet bills, let's check out some other pages that utilize CSS, this one we'll keep plain and the others will use the exact same HTML</p>
+            </div>
+        </div>
+    </div>
+</body>
+<!-- You may look at this page and think, wow that's disgusting thats so much text I'll never be able to read anything, go check out the classes! -->
+ <!-- In general with coding you'll hear the words D.R.Y. Don't repeat yourself. If you find yourself repeating code a lot that's called a "code smell" it's that bad feeling you get which means there's probably a better way to do it-->
